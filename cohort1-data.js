@@ -498,8 +498,8 @@ window.COHORT1 = {
    "outcome": "숫자가 바뀌는 나만의 대시보드 + 검산표 + 하루 루틴",
    "guide": "",
    "image": "",
-   "video": "assets/cohort1-videos/s4.mp4",
-   "poster": "assets/cohort1-videos/s4.jpg"
+   "video": "",
+   "poster": ""
   }
  ]
 };
