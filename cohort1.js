@@ -73,6 +73,7 @@
         '<div class="chips">' + s.tools.map(function (t) { return '<span class="chip">' + esc(t) + '</span>'; }).join('') + '</div>' +
         '<div class="s-out"><span>이 회차가 끝나면 내 손에</span><strong>' + esc(s.outcome) + '</strong></div>' +
         (s.video ? '<video class="s-video" controls preload="none" playsinline poster="' + esc(s.poster) + '" src="' + esc(s.video) + '" aria-label="' + esc(s.label) + ' 소개 영상"></video>' : '') +
+        (s.id === 's3' && document.getElementById('ytg-s3') ? document.getElementById('ytg-s3').innerHTML : '') +
         '<div class="s-grid">' +
           '<div class="box"><h4>120분 진행</h4><ol class="flow">' + flow + '</ol></div>' +
           '<div class="box"><h4>오늘 따라 하는 것</h4><ol class="steps">' + s.steps.map(function (t) { return '<li>' + md(t) + '</li>'; }).join('') + '</ol>' +
